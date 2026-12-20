@@ -1,0 +1,12 @@
+# Raw large datasets & database dumps
+*.csv
+*.tsv
+*.txt
+*.dump
+*.sql.gz
+*.backup
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
